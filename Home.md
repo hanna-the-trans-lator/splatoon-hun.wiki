@@ -1,1 +1,3 @@
-Welcome to the splatoon-hun wiki!
+Úgylátom, szeretnéd magyarítani a splatoon játékodat.
+
+Első kérdés, Wii U-t vagy Cemu-t használsz?
