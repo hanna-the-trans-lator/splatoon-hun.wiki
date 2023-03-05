@@ -1,3 +1,2 @@
-Úgylátom, szeretnéd magyarítani a splatoon játékodat.
-
-a wii u segítséget később beírom.
+Üdv!
+Kattints az alcímekre jobb oldalon, attól függően, hogy mely módon szeretnéd telepíteni a fordítást.
