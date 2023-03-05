@@ -1,1 +1,2 @@
-Üdv! Kattints az alcímekre jobb oldalon, attól függően, hogy mely módon szeretnéd telepíteni a fordítást.
+Üdv!
+A Wii U telepítés nincs itt leírva. ugyanúgy lehet telepíteni, mint bármi más mod-ot. Máshol található segítség.
